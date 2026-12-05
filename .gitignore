@@ -1,0 +1,10 @@
+# Trae workspace internals
+.trae/
+.screenshots/
+
+# Build artifacts
+*.o
+*.i
+*.ppm
+*.exe
+a.out
