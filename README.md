@@ -160,4 +160,4 @@ bare-metal porting notes, window/task compositor details and host tooling.
 
 ## License
 
-MIT. See the header comment in `landmanles.h`.
+MIT. See [LICENSE](LICENSE).
