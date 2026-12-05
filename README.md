@@ -10,6 +10,9 @@ Landmanles parses, lays out, paints and handles the widgets.
 - **One include**: `#include "landmanles.h"`, one implementation translation unit
 - **Software renderer**: rounded boxes, gradients, shadows, transforms,
   anti-aliased bitmap and TrueType text, vector icons, charts
+- **Images**: built-in QOI decoder through `lm_qoi_decode` / `lv_img_set_qoi`,
+  plus raw RGBA blits; `LM_NO_QOI` removes it
+- **Window manager**: drag, resize, maximize, minimize, taskbar and lock screen
 - **Widgets**: buttons, inputs, textareas, selects, sliders, switches, dialogs,
   tables, accordions, toasts, scrolling
 - **Multi-window / multi-task compositor** with per-namespace fault isolation
@@ -51,6 +54,16 @@ Keep `landmanles.h` and the `landmanles/` directory together when copying or
 publishing the library. `LM_DEMO_MAIN`, `LM_HOST`, `LM_THREAD_SAFE`, `LM_NO_TTF`,
 `LM_NO_QOI` and `LM_LVGL_COMPAT` behave as before, including repeated includes
 and declaring first / implementing later.
+
+## Single-file release
+
+Prefer one header? The [Releases](https://github.com/Nefu-Dev/lanmanles/releases)
+page publishes the amalgamated `landmanles.h` (no `landmanles/` directory
+required), the matching `docs.md`, screenshots and a ready-to-extract zip.
+
+The repository itself keeps the modular layout below: the root `landmanles.h`
+is an aggregate that includes `landmanles/*.h`, while the release header is the
+same library flattened into one file.
 
 ## Roadmap of the code
 

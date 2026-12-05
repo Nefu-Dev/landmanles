@@ -130,7 +130,7 @@
 --------------------------------------------------------------------------------
   * Single-threaded, not thread-safe; multiple contexts may be created but share a static pool by default.
   * Text uses the built-in 8x8 bitmap font, scalable; no complex shaping / bidirectional text.
-  * No float, calc(), pseudo-elements, active @media, or image decoding (QOI hook reserved).
+  * No float, calc(), pseudo-elements, active @media, or image codecs beyond QOI.
   * No margin collapsing in layout; table is simulated via flex; no multi-column.
   * Transforms are 2D affine; text and SDF icons are inverse-transform sampled per pixel; rotation works.
   * All elements default to border-box? No - follows CSS default content-box; overridable via CSS.
